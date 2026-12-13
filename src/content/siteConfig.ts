@@ -6,7 +6,7 @@ export const siteConfig: SiteConfig = {
   brandNameEn: "Durrat Almunawwara Co.",
   brandShort: "DMTC",
   email: "info@munawwara.com",
-  phones: ["+966508823748", "+966579435198"],
+  phones: ["+966555967366", "+966579435198"],
   // Ops WhatsApp channel (not listed on the profile page)
   whatsappNumber: "966556616713",
   address: {
